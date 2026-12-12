@@ -1,10 +1,11 @@
 
 name: Build UGU-JP APK
 
-on:
+"on":
   workflow_dispatch:
   push:
-    branches: [principal]
+    branches:
+      - main
 
 jobs:
   build:
